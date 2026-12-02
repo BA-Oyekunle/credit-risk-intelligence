@@ -33,3 +33,28 @@ The project is organized into reusable source code, notebooks, data directories,
 
 Python, Pandas, NumPy, Scikit-learn, SciPy, Statsmodels, Matplotlib, Seaborn, Pytest, FastAPI, Git, and Docker.
 
+## Advanced Modeling and Hyperparameter Optimization
+
+Three classification approaches were investigated: Logistic Regression, Random Forest, and XGBoost.
+
+Random Forest and XGBoost were trained using class-imbalance adjustments and evaluated using ROC-AUC, PR-AUC, precision, recall, and F1-score.
+
+Hyperparameter optimization was performed using RandomizedSearchCV with three-fold stratified cross-validation, using average precision (PR-AUC) as the optimization metric.
+
+### Selected Model: Tuned XGBoost
+
+| Evaluation metric | Result |
+|---|---:|
+| ROC-AUC | 0.7233 |
+| PR-AUC | 0.3923 |
+| Default precision | 0.3421 |
+| Default recall | 0.6052 |
+| Default F1-score | 0.4371 |
+| Accuracy | 0.6943 |
+
+The selected model achieved a cross-validation PR-AUC of 0.3777.
+
+The results demonstrate improved default identification compared with the initial Logistic Regression baseline, particularly in default-class recall.
+
+The model remains subject to further probability calibration, decision-threshold optimization, feature-validity assessment, and explainability analysis before it can be considered suitable for a lending decision-support prototype.
+

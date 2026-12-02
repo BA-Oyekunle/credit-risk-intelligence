@@ -1,22 +1,4 @@
-
 # ============================================================
-# CREDIT RISK INTELLIGENCE
-# MILESTONE 7: PROBABILITY CALIBRATION
-# MILESTONE 7.1: FINANCIAL LOSS OPTIMIZATION
-#
-# Currency: USD
-# Dataset: LendingClub loan_data.csv
-#
-# IMPORTANT:
-# This dataset does not contain actual repayment or recovery
-# amounts. Financial losses are therefore estimated using:
-#
-# Estimated Loss = Loan Exposure * LGD
-#
-# False-positive costs and LGD are supplied by the user.
-# No financial cost assumptions are hardcoded.
-# ============================================================
-
 from pathlib import Path
 import json
 import logging

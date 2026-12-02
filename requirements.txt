@@ -1,26 +1,36 @@
-pandas
-numpy
-scikit-learn
-matplotlib
+
+# Core data science and machine learning
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+xgboost==3.4.1
+
+# Visualisation and explainability
+matplotlib==3.11.2
 seaborn
-scipy
+pillow==13.0.0
+shap==0.54.1
+
+# Data science development
 statsmodels
 jupyter
 ipykernel
 pyarrow
 pytest
 pandera
+
+# Environment management
 python-dotenv
-shap
-joblib
 
 # API
 fastapi==0.165.0
 uvicorn[standard]==0.54.0
 
-# Machine Learning
-xgboost==3.4.1
-
 # PostgreSQL
 SQLAlchemy==2.1.9
 psycopg[binary]==3.3.9
+
+# Streamlit application
+streamlit==1.68.0
